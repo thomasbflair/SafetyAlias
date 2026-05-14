@@ -1,0 +1,21 @@
+# SafetyAlias — never publish real mapping data
+safetyalias_data.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+
+# Environment & secrets
+.env
+*.local
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

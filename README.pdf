@@ -1,0 +1,347 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+3 0 obj
+<< /Length 3633 >>
+stream
+BT
+/F1 20 Tf
+1 0 0 1 54 738 Tm
+(SafetyAlias) Tj
+/F1 11 Tf
+1 0 0 1 54 723 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 717 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 709 Tm
+(SafetyAlias is a small local web app for replacing sensitive names in prompts before) Tj
+/F1 11 Tf
+1 0 0 1 54 694 Tm
+(sending them to an AI tool, then restoring the real names when the answer comes back.) Tj
+/F1 11 Tf
+1 0 0 1 54 679 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 671 Tm
+(It is designed for people who want help writing or reviewing SQL, schemas, data notes,) Tj
+/F1 11 Tf
+1 0 0 1 54 656 Tm
+(or technical prompts without exposing real database names, table names, column names,) Tj
+/F1 11 Tf
+1 0 0 1 54 641 Tm
+(business terms, or internal strings to an external service.) Tj
+/F1 11 Tf
+1 0 0 1 54 626 Tm
+() Tj
+/F1 15 Tf
+1 0 0 1 54 618 Tm
+(What It Does) Tj
+/F1 11 Tf
+1 0 0 1 54 603 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 595 Tm
+(- Stores real-to-alias mappings locally in safetyalias_data.json) Tj
+/F1 11 Tf
+1 0 0 1 54 580 Tm
+(- Converts sensitive prompts into AI-safe versions) Tj
+/F1 11 Tf
+1 0 0 1 54 565 Tm
+(- Restores AI output back to the original local names) Tj
+/F1 11 Tf
+1 0 0 1 54 550 Tm
+(- Auto-generates aliases such as db_001, table_001, and field_001) Tj
+/F1 11 Tf
+1 0 0 1 54 535 Tm
+(- Detects likely private values from pasted SQL or prompt text) Tj
+/F1 11 Tf
+1 0 0 1 54 520 Tm
+(- Saves repeat prompt templates for common tasks) Tj
+/F1 11 Tf
+1 0 0 1 54 505 Tm
+(- Supports bulk imports for schema, table, column, database, string, and other) Tj
+/F1 11 Tf
+1 0 0 1 54 490 Tm
+(  values) Tj
+/F1 11 Tf
+1 0 0 1 54 475 Tm
+(- Runs entirely on 127.0.0.1 with Python's standard library) Tj
+/F1 11 Tf
+1 0 0 1 54 460 Tm
+() Tj
+/F1 15 Tf
+1 0 0 1 54 452 Tm
+(Why It Matters) Tj
+/F1 11 Tf
+1 0 0 1 54 437 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 429 Tm
+(AI tools are useful for debugging SQL, explaining schemas, generating queries, and) Tj
+/F1 11 Tf
+1 0 0 1 54 414 Tm
+(improving technical writing. The problem is that prompts can accidentally include) Tj
+/F1 11 Tf
+1 0 0 1 54 399 Tm
+(private details: production database names, customer-specific schemas, column names) Tj
+/F1 11 Tf
+1 0 0 1 54 384 Tm
+(that reveal business logic, vendor terms, internal workflow labels, or values copied) Tj
+/F1 11 Tf
+1 0 0 1 54 369 Tm
+(from real systems.) Tj
+/F1 11 Tf
+1 0 0 1 54 354 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 346 Tm
+(SafetyAlias gives you a lightweight local translation layer. You keep the sensitive) Tj
+/F1 11 Tf
+1 0 0 1 54 331 Tm
+(vocabulary on your machine, send only aliases to the AI, then translate the answer) Tj
+/F1 11 Tf
+1 0 0 1 54 316 Tm
+(back after review.) Tj
+/F1 11 Tf
+1 0 0 1 54 301 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 293 Tm
+(SafetyAlias is not a full data-loss prevention system, legal compliance tool, or) Tj
+/F1 11 Tf
+1 0 0 1 54 278 Tm
+(security scanner. It is a practical local helper for reducing accidental disclosure in) Tj
+/F1 11 Tf
+1 0 0 1 54 263 Tm
+(day-to-day AI workflows.) Tj
+/F1 11 Tf
+1 0 0 1 54 248 Tm
+() Tj
+/F1 15 Tf
+1 0 0 1 54 240 Tm
+(Quick Start) Tj
+/F1 11 Tf
+1 0 0 1 54 225 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 217 Tm
+(Requirements:) Tj
+/F1 11 Tf
+1 0 0 1 54 202 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 194 Tm
+(- Python 3.10 or newer) Tj
+/F1 11 Tf
+1 0 0 1 54 179 Tm
+(- A modern browser) Tj
+/F1 11 Tf
+1 0 0 1 54 164 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 156 Tm
+(Run the app:) Tj
+/F1 11 Tf
+1 0 0 1 54 141 Tm
+() Tj
+/F2 9 Tf
+1 0 0 1 54 133 Tm
+(python app.py) Tj
+/F1 11 Tf
+1 0 0 1 54 121 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 113 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 105 Tm
+(Then open:) Tj
+/F1 11 Tf
+1 0 0 1 54 90 Tm
+() Tj
+/F2 9 Tf
+1 0 0 1 54 82 Tm
+(http://127.0.0.1:8765) Tj
+/F1 11 Tf
+1 0 0 1 54 70 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 62 Tm
+() Tj
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Length 2791 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 54 738 Tm
+(On Windows, you can also run:) Tj
+/F1 11 Tf
+1 0 0 1 54 723 Tm
+() Tj
+/F2 9 Tf
+1 0 0 1 54 715 Tm
+(.\\run_safetyalias.bat) Tj
+/F1 11 Tf
+1 0 0 1 54 703 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 695 Tm
+() Tj
+/F1 15 Tf
+1 0 0 1 54 687 Tm
+(Basic Workflow) Tj
+/F1 11 Tf
+1 0 0 1 54 672 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 664 Tm
+(1. Add mappings for sensitive names, such as customer_billing_prod to db_001.) Tj
+/F1 11 Tf
+1 0 0 1 54 649 Tm
+(2. Paste a prompt or SQL snippet into Prepare for AI.) Tj
+/F1 11 Tf
+1 0 0 1 54 634 Tm
+(3. Select Convert to Aliases.) Tj
+/F1 11 Tf
+1 0 0 1 54 619 Tm
+(4. Send the AI-safe version to your AI tool.) Tj
+/F1 11 Tf
+1 0 0 1 54 604 Tm
+(5. Paste the AI response into Restore Output.) Tj
+/F1 11 Tf
+1 0 0 1 54 589 Tm
+(6. Select Restore Real Values.) Tj
+/F1 11 Tf
+1 0 0 1 54 574 Tm
+(7. Review the restored output before running or sharing it.) Tj
+/F1 11 Tf
+1 0 0 1 54 559 Tm
+() Tj
+/F1 15 Tf
+1 0 0 1 54 551 Tm
+(Data and Privacy) Tj
+/F1 11 Tf
+1 0 0 1 54 536 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 528 Tm
+(Your mappings are stored in safetyalias_data.json. This file is intentionally ignored) Tj
+/F1 11 Tf
+1 0 0 1 54 513 Tm
+(by Git so your local aliases and real values are not published.) Tj
+/F1 11 Tf
+1 0 0 1 54 498 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 490 Tm
+(A safe starter file is included as safetyalias_data.example.json. If you want a fresh) Tj
+/F1 11 Tf
+1 0 0 1 54 475 Tm
+(local data file, copy or rename that example to safetyalias_data.json.) Tj
+/F1 11 Tf
+1 0 0 1 54 460 Tm
+() Tj
+/F1 15 Tf
+1 0 0 1 54 452 Tm
+(Project Structure) Tj
+/F1 11 Tf
+1 0 0 1 54 437 Tm
+() Tj
+/F2 9 Tf
+1 0 0 1 54 429 Tm
+(safetyalias/) Tj
+/F2 9 Tf
+1 0 0 1 54 417 Tm
+(  app.py                         # Local web server, UI, and API) Tj
+/F2 9 Tf
+1 0 0 1 54 405 Tm
+(  run_safetyalias.bat            # Windows launcher) Tj
+/F2 9 Tf
+1 0 0 1 54 393 Tm
+(  safetyalias_data.example.json  # Safe starter data file) Tj
+/F2 9 Tf
+1 0 0 1 54 381 Tm
+(  docs/) Tj
+/F2 9 Tf
+1 0 0 1 54 369 Tm
+(    USER_GUIDE.md                # Instructional document) Tj
+/F2 9 Tf
+1 0 0 1 54 357 Tm
+(    ONE_PAGER.md                 # Short overview for sharing) Tj
+/F1 11 Tf
+1 0 0 1 54 345 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 337 Tm
+() Tj
+/F1 15 Tf
+1 0 0 1 54 329 Tm
+(Notes for GitHub Publishing) Tj
+/F1 11 Tf
+1 0 0 1 54 314 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 306 Tm
+(Before publishing, confirm that safetyalias_data.json is not staged or committed. It) Tj
+/F1 11 Tf
+1 0 0 1 54 291 Tm
+(may contain real private names.) Tj
+/F1 11 Tf
+1 0 0 1 54 276 Tm
+() Tj
+/F2 9 Tf
+1 0 0 1 54 268 Tm
+(git status --short) Tj
+/F1 11 Tf
+1 0 0 1 54 256 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 248 Tm
+() Tj
+/F1 11 Tf
+1 0 0 1 54 240 Tm
+(The included .gitignore already excludes local app data, Python cache files, and) Tj
+/F1 11 Tf
+1 0 0 1 54 225 Tm
+(server logs.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000153 00000 n 
+0000003838 00000 n 
+0000003974 00000 n 
+0000006817 00000 n 
+0000006953 00000 n 
+0000007016 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+7065
+%%EOF

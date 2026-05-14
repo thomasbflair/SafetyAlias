@@ -1,0 +1,9 @@
+{
+  "settings": {
+    "enforce_unique_aliases": true,
+    "match_whole_tokens": true,
+    "theme": "light"
+  },
+  "mappings": [],
+  "requests": []
+}
